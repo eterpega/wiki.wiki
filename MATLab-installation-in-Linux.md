@@ -124,9 +124,9 @@ sudo cp -rf /(libmwservices.so 파일 경로)/libmwservices.so /usr/local/MATLAB
 
 $ sudo matlab
 
->> s=setiings;
->> s.matlab.desktop.DisplayScaleFactor.PersonalValue=2.0
->> exit
+  ``` >> s=setiings; ```
+  ``` >> s.matlab.desktop.DisplayScaleFactor.PersonalValue=2.0 ```
+  ``` >> exit ```
 
 $ matlab
 
