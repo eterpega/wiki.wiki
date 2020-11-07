@@ -91,6 +91,8 @@
 
 
 
+
+
 ## 3. 주석처리
 <---주석!-->
 
@@ -116,3 +118,15 @@ sudo cp -rf /(libmwservices.so 파일 경로)/libmwservices.so /usr/local/MATLAB
 - 초기 실행시 license activation 한다.
 
     - license file 경로 (/usr/local/MATLAB/R2017a/)
+
+
+## 5. Setting display Resolution
+
+$ sudo matlab
+
+>> s=setiings;
+>> s.matlab.desktop.DisplayScaleFactor.PersonalValue=2.0
+>> exit
+
+$ matlab
+
